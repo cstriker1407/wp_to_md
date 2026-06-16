@@ -1,0 +1,1 @@
+wp_to_md 是一套将 WordPress .wpress 备份转换为结构化 Markdown 的迁移工具集，支持一键完成解包、HTML 转 Markdown、代码块规则清洗三个阶段，并自动为每篇文章创建供 AI 填写的摘要、分类、封面关键词占位文件。配合 AI 助手（Claude Code、GPT-4o 等）批量优化正文后，再由 gen_covers.py 从关键词生成词云风格封面图，最终产出可直接发布到 CSDN、Hexo、Hugo 等平台的完整文章包。
